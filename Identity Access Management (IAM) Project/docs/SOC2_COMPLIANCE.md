@@ -28,21 +28,6 @@ The Infotact Identity Access Management (IAM) system is a proof-of-concept imple
 
 ### 2.1 Logical Access Control (CC6.1)
 
-**Control:** Role-Based Access Control (RBAC) with OAuth 2.0 / OpenID Connect
-
-**Evidence:**
-- **Screenshot 1a:** Keycloak Admin Console → Realm Roles
-  - Path: `docs/screenshots/01-keycloak-realm-roles.png`
-  - Shows: Admin, Developer, Viewer roles defined in Infotact realm
-  
-- **Screenshot 1b:** Groups with Role Assignment
-  - Path: `docs/screenshots/01-keycloak-groups.png`
-  - Shows: Developers, AdminTeam, Viewers groups with role mappings
-
-- **Screenshot 1c:** Access Token Claims
-  - Path: `docs/screenshots/01-access-token-claims.png`
-  - Shows: `realm_access.roles` and `groups` claims in JWT (decoded token)
-
 **Implementation:**
 ```
 Realm: Infotact
