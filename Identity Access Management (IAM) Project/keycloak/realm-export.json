@@ -1,0 +1,46 @@
+{
+  "id": "infotact-realm",
+  "realm": "Infotact",
+  "enabled": true,
+  "sslRequired": "external",
+  "users": [],
+  "roles": {
+    "realm": [
+      { "name": "Admin" },
+      { "name": "Developer" },
+      { "name": "Viewer" }
+    ]
+  },
+  "groups": [
+    {
+      "name": "AdminTeam",
+      "path": "/AdminTeam",
+      "realmRoles": ["Admin"]
+    },
+    {
+      "name": "Developers",
+      "path": "/Developers",
+      "realmRoles": ["Developer"]
+    },
+    {
+      "name": "Viewers",
+      "path": "/Viewers",
+      "realmRoles": ["Viewer"]
+    }
+  ],
+  "clients": [
+    {
+      "clientId": "flask-app",
+      "name": "Flask Demo App",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "secret": "flask-secret",
+      "redirectUris": ["http://localhost:5000/callback"],
+      "attributes": {
+        "post.logout.redirect.uris": "http://localhost:5000/"
+      }
+    }
+  ],
+  "eventsEnabled": false
+}
